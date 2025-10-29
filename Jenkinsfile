@@ -1,7 +1,7 @@
 pipeline {
     agent any
     environment {
-        IMAGE = "your-dockerhub-username/my-web-app" // <- change to your repo
+        IMAGE = "vijayreddygoli811/my-web-app" // updated to your Docker Hub repo
         CRED_ID = "dockerhub" // <- Jenkins credentials id (username/password)
     }
     stages {
